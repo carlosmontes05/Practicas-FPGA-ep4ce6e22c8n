@@ -5,7 +5,7 @@
 **Programa:** Ingeniería Mecatrónica  
 **Docente:** Dr. Navarrete Guzmán Antonio  
 **Alumnos:** Davalos Ortega Jimmy Cuauhtémoc (23400755) · Carlos Francisco Montes Oropeza (23400781)  
-**Lugar:** Tepic, Nayarit[cite: 7]
+**Lugar:** Tepic, Nayarit
 
 Repositorio con las **50 prácticas** de diseño digital desarrolladas en **Verilog HDL**, gestionadas en **Quartus Prime** y comprobadas en la tarjeta **Cyclone IV EP4CE6E22C8N**, junto con los bancos de prueba y módulos auxiliares documentados en el reporte[cite: 10, 11, 159].
 
